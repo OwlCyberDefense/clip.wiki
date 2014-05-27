@@ -56,13 +56,13 @@ make help
 
 Note that this is an Beta release.
 
-### Grab the pre-rolled X86\_64 ISO {#Grabthepre-rolledX86_64ISO}
+### Grab the pre-rolled X86\_64 ISO
 
-<http://oss.tresys.com/files/clip/clip-rhel6-2-x86_64-beta.iso>\
+<https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-rhel6-2-x86_64-beta.iso>\
  SHA-256:
 511ec463cfee13fa4d01b9de3b4bd0e251da1f2948130ec0bc27c0a1b53a49ff\
 
-### Grab the git repo and build from source {#Grabthegitrepoandbuildfromsource2}
+### Grab the git repo and build from source
 
 ``` {.wiki}
 git clone http://oss.tresys.com/git/clip.git clip
@@ -81,7 +81,7 @@ Note that this is an Alpha release.
 
 ### Grab the pre-rolled X86\_64 ISO
 
-<http://oss.tresys.com/files/clip/clip-rhel6-2-x86_64-alpha.iso>\
+<https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-rhel6-2-x86_64-alpha.iso>\
  SHA-256:
 45ed4035e124fa7bee87527c7526307032da6491e39ff3e00cc4ddd683bc9f14\
 
@@ -826,7 +826,7 @@ found on this page should be downloaded and installed as described in
 >  SHA-1:
 > [f08babe9ab29a40b8e5e39adcf2db4c09da9124a](/projects/clip/changeset/f08babe9ab29a40b8e5e39adcf2db4c09da9124a "No changeset f08babe9ab29a40b8e5e39adcf2db4c09da9124a in the repository")\
 
-### Userland Binary Packages {#UserlandBinaryPackages8}
+### Userland Binary Packages
 
 -   [Downloads 32 bit Userland Binary Packages](#32bit)
 -   [Downloads 64 bit Userland Binary Packages](#64bit)
