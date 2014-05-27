@@ -28,7 +28,7 @@ The requirements identify the following four areas: Confidentiality,
 Integrity, Availability and Accountability. CLIP is designed to support
 these areas in the following manner.
 
--   Confidentiality: SELinux policy is used in CLIP to guarantee that
+-   **Confidentiality**: SELinux policy is used in CLIP to guarantee that
     only those entities with sufficient access approval may process
     sensitive data. The extensible nature of SELinux policy enables a
     developer to manage sensitive data, and create a security policy
@@ -37,16 +37,16 @@ these areas in the following manner.
     Solutions, which needs to have fine-grained control over the
     disclosure of information, most of which could be managed by proper
     configuration of SELinux policy.
--   Integrity: A secure system must protect against unauthorized
+-   **Integrity**: A secure system must protect against unauthorized
     modification of data. Data integrity need not be limited to system
     security relevant information, but all information contained on the
     system. The mandatory access controls provided by SELinux ensures
     the integrity of the data.
--   Availability: SELinux policy isolates data into separate security
+-   **Availability**: SELinux policy isolates data into separate security
     domains. CLIP provides a utility to backup file security labels,
     allowing overall filesystem backup to occur without affecting the
     security relevant state of the filesystem.
--   Accountability: In any type of secure system, it is essential to
+-   **Accountability**: In any type of secure system, it is essential to
     maintain accountability for security relevant events. CLIP uses
     system call auditing, combined with the auditing and user
     authentication capabilities of SELinux, to provide administrators
