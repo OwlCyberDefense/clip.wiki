@@ -1,18 +1,18 @@
 #Download a CLIP Release
 
--   [Download CLIP for RHEL 6.3](#RHEL6.3)
--   [Download CLIP for RHEL 6.2](#RHEL6.2)
--   [Download CLIP for RHEL 6.2 Beta](#RHEL6.2BETA)
--   [Download CLIP for RHEL 6.2 Alpha](#RHEL6.2ALPHA)
--   [Download CLIP 3.1.4 RHEL 5.5](#CLIP3.1.3RHEL5.4)
--   [Download CLIP 3.1.3 RHEL 5.4](#CLIP3.1.3RHEL5.4)
--   [Download CLIP 3.1.2 RHEL 5.3](#CLIP3.1.2RHEL5.3)
--   [Download CLIP 3.1.1 RHEL 5.3](#CLIP3.1.1RHEL5.3)
--   [Download RHEL 5.3](#RHEL5.3)
--   [Download RHEL 5.2](#RHEL5.2)
--   [Download RHEL 5.1](#RHEL5.1)
--   [Download RHEL 5](#RHEL5)
--   [Download RHEL 4](#RHEL4)
+-   [Download CLIP for RHEL 6.3](#clip-for-rhel-63)
+-   [Download CLIP for RHEL 6.2](#clip-for-rhel-62)
+-   [Download CLIP for RHEL 6.2 Beta](#clip-for-rhel-62-beta)
+-   [Download CLIP for RHEL 6.2 Alpha](#clip-for-rhel-62-alpha)
+-   [Download CLIP 3.1.4 RHEL 5.5](#clip-314-for-rhel-55)
+-   [Download CLIP 3.1.3 RHEL 5.4](#clip-313-for-rhel-54)
+-   [Download CLIP 3.1.2 RHEL 5.3](#clip-312-rhel-53)
+-   [Download CLIP 3.1.1 RHEL 5.3](#clip-311-rhel-53)
+-   [Download RHEL 5.3](#rhel53)
+-   [Download RHEL 5.2](#rhel52)
+-   [Download RHEL 5.1](#rhel51)
+-   [Download RHEL 5](#rhel5)
+-   [Download RHEL 4](#rhel4)
 
 * * * * *
 
