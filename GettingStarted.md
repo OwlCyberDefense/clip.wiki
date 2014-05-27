@@ -10,12 +10,12 @@ recommend using the CLIP instance for the latest officially released
 operating system.
 
 -   [Installing CLIP for RHEL 6](#installing-the-clip-for-rhel-6)
--   [Installing CLIP 3.1.3 RHEL 5.4 or CLIP 3.1.4 RHEL 5.5](#installing-the-clip-3.1.3-rhel-5.4-or-clip-3.1.4-rhel-5.5-base-system)
--   [Installing CLIP 3.1.2 RHEL 5.3](#installing-the-clip-3.1.2-rhel-5.3-base-system)
--   [Installing CLIP 3.1.1 RHEL 5.3](#installing-the-clip-3.1.1-rhel-5.3-base-system)
--   [Installing RHEL 5.3](#installing-the-rhel-5.3-base-system)
--   [Installing RHEL 5.2](#installing-the-rhel-5.2-base-system)
--   [Installing RHEL 5.1](#installing-the-rhel-5.1-base-system)
+-   [Installing CLIP 3.1.3 RHEL 5.4 or CLIP 3.1.4 RHEL 5.5](#installing-the-clip-313-rhel-54-or-clip-314-rhel-55-base-system)
+-   [Installing CLIP 3.1.2 RHEL 5.3](#installing-the-clip-312-rhel-53-base-system)
+-   [Installing CLIP 3.1.1 RHEL 5.3](#installing-the-clip-311-rhel-53-base-system)
+-   [Installing RHEL 5.3](#installing-the-rhel-53-base-system)
+-   [Installing RHEL 5.2](#installing-the-rhel-52-base-system)
+-   [Installing RHEL 5.1](#installing-the-rhel-51-base-system)
 -   [Installing RHEL 5](#installing-the-rhel-5-base-system)
 -   [Installing RHEL 4](#installing-the-rhel-4-base-system)
 
