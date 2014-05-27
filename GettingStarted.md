@@ -9,7 +9,7 @@ For a new project, unless other overriding requirements exists, we
 recommend using the CLIP instance for the latest officially released
 operating system.
 
--   [Installing CLIP for RHEL 6](#RHEL6)
+-   [Installing CLIP for RHEL 6](#Installing-the-CLIP-for-RHEL-6)
 -   [Installing CLIP 3.1.3 RHEL 5.4 or CLIP 3.1.4 RHEL 5.5](#RHEL5.4)
 -   [Installing CLIP 3.1.2 RHEL 5.3](#CLIP3.1.2RHEL5.3)
 -   [Installing CLIP 3.1.1 RHEL 5.3](#CLIP3.1.1RHEL5.3)
