@@ -8,11 +8,11 @@
 -   [Download CLIP 3.1.3 RHEL 5.4](#clip-313-for-rhel-54)
 -   [Download CLIP 3.1.2 RHEL 5.3](#clip-312-rhel-53)
 -   [Download CLIP 3.1.1 RHEL 5.3](#clip-311-rhel-53)
--   [Download RHEL 5.3](#rhel53)
--   [Download RHEL 5.2](#rhel52)
--   [Download RHEL 5.1](#rhel51)
--   [Download RHEL 5](#rhel5)
--   [Download RHEL 4](#rhel4)
+-   [Download RHEL 5.3](#rhel-53)
+-   [Download RHEL 5.2](#rhel-52)
+-   [Download RHEL 5.1](#rhel-51)
+-   [Download RHEL 5](#rhel-5)
+-   [Download RHEL 4](#rhel-4)
 
 * * * * *
 
