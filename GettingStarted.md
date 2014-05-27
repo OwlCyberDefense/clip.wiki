@@ -9,15 +9,15 @@ For a new project, unless other overriding requirements exists, we
 recommend using the CLIP instance for the latest officially released
 operating system.
 
--   [Installing CLIP for RHEL 6](#Installing-the-CLIP-for-RHEL-6)
--   [Installing CLIP 3.1.3 RHEL 5.4 or CLIP 3.1.4 RHEL 5.5](#RHEL5.4)
--   [Installing CLIP 3.1.2 RHEL 5.3](#CLIP3.1.2RHEL5.3)
--   [Installing CLIP 3.1.1 RHEL 5.3](#CLIP3.1.1RHEL5.3)
--   [Installing RHEL 5.3](#RHEL5.3)
--   [Installing RHEL 5.2](#RHEL5.2)
--   [Installing RHEL 5.1](#RHEL5.1)
--   [Installing RHEL 5](#RHEL5)
--   [Installing RHEL 4](#RHEL4)
+-   [Installing CLIP for RHEL 6](#installing-the-clip-for-rhel-6)
+-   [Installing CLIP 3.1.3 RHEL 5.4 or CLIP 3.1.4 RHEL 5.5](#installing-the-clip-3.1.3-rhel-5.4-or-clip-3.1.4-rhel-5.5-base-system)
+-   [Installing CLIP 3.1.2 RHEL 5.3](#installing-the-clip-3.1.2-rhel-5.3-base-system)
+-   [Installing CLIP 3.1.1 RHEL 5.3](#installing-the-clip-3.1.1-rhel-5.3-base-system)
+-   [Installing RHEL 5.3](#installing-the-rhel-5.3-base-system)
+-   [Installing RHEL 5.2](#installing-the-rhel-5.2-base-system)
+-   [Installing RHEL 5.1](#installing-the-rhel-5.1-base-system)
+-   [Installing RHEL 5](#installing-the-rhel-5-base-system)
+-   [Installing RHEL 4](#installing-the-rhel-4-base-system)
 
 * * * * *
 
@@ -1210,7 +1210,7 @@ installed individually or collectively as part of a tarball. Users
 interested in a quick installation should follow the instructions found
 in Quick Install.
 
-### Quick Install {#QuickInstall}
+### Quick Install
 
 To install the packages simultaneously, download the tarball found in
 the All Files section of
@@ -1230,7 +1230,7 @@ reboot
 Note: Replacing the (arch) with the correct identifier for the system
 architecture, e.g. 'i386' or 'x86\_64'.
 
-### Installing Packages Individually {#InstallingPackagesIndividually}
+### Installing Packages Individually
 
 The installation of individual packages needs to occur in two phases,
 the second of which requires setting SELinux's enforcing mode to
