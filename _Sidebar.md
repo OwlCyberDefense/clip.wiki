@@ -3,6 +3,9 @@
  * [[GettingStarted]]
  * [[AnalysisBackground]]
 * [[DownloadRelease]]
+ * [[DownloadReleaseEL6]]
+ * [[DownloadReleaseEL5]]
+ * [[DownloadReleaseEL4]]
 * [[SourceCodeCheckout]]
 * [MailingList](http://oss.tresys.com/mailman/listinfo/clip)
 * [Contact](mailto:clip@oss.tresys.com)
