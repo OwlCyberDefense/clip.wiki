@@ -1,3 +1,6 @@
+-   [Download CLIP for RHEL 6.3](#clip-for-rhel-63)
+-   [Download CLIP for RHEL 6.2](#clip-for-rhel-62)
+
 ##CLIP for RHEL 6.3
 
 This is the latest release of CLIP for RHEL 6.3. The release was
