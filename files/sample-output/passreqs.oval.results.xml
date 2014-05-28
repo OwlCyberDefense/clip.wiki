@@ -1,0 +1,669 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oval_results xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://oval.mitre.org/XMLSchema/oval-results-5" xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-results-5 http://oval.mitre.org/language/version5.5/ovalresults/complete/oval-results-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 http://oval.mitre.org/language/version5.5/ovalresults/complete/oval-common-schema.xsd">
+  <generator>
+    <oval:product_name>OPEN SCAP</oval:product_name>
+    <oval:schema_version>5.5</oval:schema_version>
+    <oval:timestamp>2010-09-17T11:59:29</oval:timestamp>
+  </generator>
+  <directives>
+    <definition_true reported="true" content="full"/>
+    <definition_false reported="true" content="full"/>
+    <definition_unknown reported="true" content="thin"/>
+    <definition_error reported="true" content="thin"/>
+    <definition_not_evaluated reported="true" content="thin"/>
+    <definition_not_applicable reported="true" content="thin"/>
+  </directives>
+  <oval_definitions xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5" xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-definitions-5 http://oval.mitre.org/language/download/schema/version5.5/ovaldefinition/complete/oval-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#independent http://oval.mitre.org/language/download/schema/version5.5/ovaldefinition/complete/independent-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#unix http://oval.mitre.org/language/download/schema/version5.5/ovaldefinition/complete/unix-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#linux http://oval.mitre.org/language/download/schema/version5.5/ovaldefinition/complete/linux-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 http://oval.mitre.org/language/download/schema/version5.5/ovaldefinition/complete/linux-common-schema.xsd">
+    <definitions>
+      <definition id="oval:com.tresys.oval.rhel:def:1000" version="1" class="compliance">
+        <metadata>
+          <title>Password-change-time</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000540"/>
+          <description>Required to wait 1+ days after changing password, to change it again</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1001"/>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1002"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1008" version="1" class="compliance">
+        <metadata>
+          <title>Passwd Accounts Have Passwords</title>
+          <affected family="unix">
+            <platform>RedHat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000560"/>
+          <description>Verify that each account in the /etc/passwd file has a password and is listed within the /etc/shadow file or is disabled.</description>
+        </metadata>
+        <criteria operator="OR">
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1008"/>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1009"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1014" version="1" class="compliance">
+        <metadata>
+          <title>(PAM) Password Complexity - Minimum Length</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000580"/>
+          <description>Password Complexity</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1015"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1019" version="1" class="compliance">
+        <metadata>
+          <title>Password Minimum Length</title>
+          <affected family="unix"/>
+          <reference source="UNIX STIG" ref_id="GEN000580"/>
+          <description>Users are required to have a minimum length password to login</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1020"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1023" version="1" class="compliance">
+        <metadata>
+          <title>Password Alphabetic Character Minimum</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000600"/>
+          <description>Password Complexity</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1024"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1029" version="1" class="compliance">
+        <metadata>
+          <title>Password Minimum Uppercase Characters</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000600"/>
+          <description>A system password must meet the minimum specified uppercase characters</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1030"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1032" version="1" class="compliance">
+        <metadata>
+          <title>Password Number of Numerics</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000620"/>
+          <description>Password Complexity</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1033"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1036" version="1" class="compliance">
+        <metadata>
+          <title>Password Number of Special Characters</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000640"/>
+          <description>Password Complexity</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1037"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1040" version="1" class="compliance">
+        <metadata>
+          <title>Password No Repeat Characters</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000640"/>
+          <description>Password Complexity</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1041"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1042" version="1" class="compliance">
+        <metadata>
+          <title>Login.defs Password Max Age</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000700"/>
+          <reference source="UNIX STIG" ref_id="GEN000720"/>
+          <description>Ensure that passwords have a max age that conform to the externally provided constrant</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1043"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1047" version="1" class="compliance">
+        <metadata>
+          <title>Password Max Age</title>
+          <affected family="unix">
+            <platform>RedHat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000700"/>
+          <reference source="UNIX STIG" ref_id="GEN000720"/>
+          <description>Password Change Every n Days</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1048"/>
+        </criteria>
+      </definition>
+      <definition id="oval:com.tresys.oval.rhel:def:1049" version="1" class="compliance">
+        <metadata>
+          <title>Password Complexity - Reuse</title>
+          <affected family="unix">
+            <platform>Red Hat Enterprise Linux 5</platform>
+          </affected>
+          <reference source="UNIX STIG" ref_id="GEN000800"/>
+          <description>Ensure passwords are not re-used within the last n changes</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:com.tresys.oval.rhel:tst:1050"/>
+        </criteria>
+      </definition>
+    </definitions>
+    <tests>
+      <textfilecontent54_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1001" version="1" check_existence="all_exist" check="all" comment="PASS_MIN_DAYS 1 exists in /etc/login.defs">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1003"/>
+      </textfilecontent54_test>
+      <shadow_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:tst:1002" version="1" check="all" comment="chg_allow should be set to 1 or greater">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1004"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1002"/>
+      </shadow_test>
+      <shadow_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:tst:1008" version="1" check_existence="none_exist" check="all" comment="Verify that all users in /etc/shadow have a non-empty password field">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1013"/>
+      </shadow_test>
+      <password_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:tst:1009" version="1" check_existence="none_exist" check="all" comment="Verify that all users in /etc/passwd exist within /etc/shadow">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1009"/>
+      </password_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1015" version="1" check="all" comment="(PAM) Verify the password minimum length meets or exceeds the specified length">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1015"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1015"/>
+      </variable_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1020" version="1" check="all" comment="Check if password minimum length meets or exceeds the specified length">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1020"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1020"/>
+      </variable_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1024" version="1" check="all" comment="Passwords must contains a minimum alphabetic characters">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1024"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1024"/>
+      </variable_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1030" version="1" check="all" comment="Passwords must contain the minimum uppercase characters">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1030"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1030"/>
+      </variable_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1033" version="1" check="all" comment="Check if the minimum number of numerics in passwords meets or exceeds the specified value.">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1033"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1033"/>
+      </variable_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1037" version="1" check="all" comment="Password must contain the specified number of special characters or more">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1037"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1037"/>
+      </variable_test>
+      <textfilecontent54_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1041" version="1" check_existence="all_exist" check="all" comment="Password must not contain any character repeats">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1018"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1041"/>
+      </textfilecontent54_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1043" version="1" check="all" comment="PASS_MAX_DAYS N exists in /etc/login.defs and is less than or equal to the externally provided requirement">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1043"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1043"/>
+      </variable_test>
+      <shadow_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:tst:1048" version="1" check="all" comment="Password change should be n (supplied externally)">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1004"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1048"/>
+      </shadow_test>
+      <variable_test xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:tst:1050" version="1" check="all" comment="Password not reused within last changes">
+        <object object_ref="oval:com.tresys.oval.rhel:obj:1050"/>
+        <state state_ref="oval:com.tresys.oval.rhel:ste:1050"/>
+      </variable_test>
+    </tests>
+    <objects>
+      <textfilecontent54_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1003" version="1">
+        <path mask="true">/etc</path>
+        <filename mask="true">login.defs</filename>
+        <pattern operation="pattern match" mask="true">^[[:space:]]*PASS_MIN_DAYS[[:space:]]+1</pattern>
+        <instance datatype="int" operation="greater than or equal" mask="true">1</instance>
+      </textfilecontent54_object>
+      <shadow_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:obj:1004" version="1">
+        <set xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+          <object_reference>oval:com.tresys.oval.rhel:obj:1005</object_reference>
+          <filter>oval:com.tresys.oval.rhel:ste:1006</filter>
+        </set>
+      </shadow_object>
+      <shadow_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:obj:1005" version="1">
+        <username operation="pattern match" mask="true">.+</username>
+      </shadow_object>
+      <password_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:obj:1009" version="1">
+        <set xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+          <object_reference>oval:com.tresys.oval.rhel:obj:1010</object_reference>
+          <filter>oval:com.tresys.oval.rhel:ste:1011</filter>
+        </set>
+      </password_object>
+      <password_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:obj:1010" version="1">
+        <username operation="pattern match" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1012"/>
+      </password_object>
+      <shadow_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:obj:1013" version="1">
+        <set xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+          <object_reference>oval:com.tresys.oval.rhel:obj:1005</object_reference>
+          <filter>oval:com.tresys.oval.rhel:ste:1007</filter>
+        </set>
+      </shadow_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1015" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1016</var_ref>
+      </variable_object>
+      <textfilecontent54_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1018" version="1" comment="Cracklib library for PAM">
+        <path mask="true">/etc/pam.d</path>
+        <filename mask="true">system-auth</filename>
+        <pattern operation="pattern match" mask="true">^[[:space:]]*(password[[:space:]]+required[[:space:]]+pam_cracklib\.so.*|password[[:space:]]+requisite[[:space:]]+pam_cracklib\.so.*)</pattern>
+        <instance datatype="int" operation="greater than or equal" mask="true">1</instance>
+      </textfilecontent54_object>
+      <textfilecontent54_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1019" version="1" comment="Unix library for PAM">
+        <path mask="true">/etc/pam.d</path>
+        <filename mask="true">system-auth</filename>
+        <pattern operation="pattern match" mask="true">^[[:space:]]*(password[[:space:]]+required[[:space:]]+pam_unix\.so.*|password[[:space:]]+requisite[[:space:]]+pam_unix\.so.*)</pattern>
+        <instance datatype="int" operation="greater than or equal" mask="true">1</instance>
+      </textfilecontent54_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1020" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1021</var_ref>
+      </variable_object>
+      <textfilecontent54_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1022" version="1">
+        <path mask="true">/etc</path>
+        <filename mask="true">login.defs</filename>
+        <pattern operation="pattern match" mask="true">^[[:space:]]*PASS_MIN_LEN[[:space:]]+([[:digit:]]+)</pattern>
+        <instance datatype="int" operation="greater than or equal" mask="true">1</instance>
+      </textfilecontent54_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1024" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1025</var_ref>
+      </variable_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1030" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1028</var_ref>
+      </variable_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1033" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1034</var_ref>
+      </variable_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1037" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1038</var_ref>
+      </variable_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1043" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1044</var_ref>
+      </variable_object>
+      <textfilecontent54_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1046" version="1">
+        <path mask="true">/etc</path>
+        <filename mask="true">login.defs</filename>
+        <pattern operation="pattern match" mask="true">^[[:space:]]*PASS_MAX_DAYS[[:space:]]+([[:digit:]]+)</pattern>
+        <instance datatype="int" operation="greater than or equal" mask="true">1</instance>
+      </textfilecontent54_object>
+      <variable_object xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:obj:1050" version="1">
+        <var_ref mask="true">oval:com.tresys.oval.rhel:var:1051</var_ref>
+      </variable_object>
+    </objects>
+    <states>
+      <shadow_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:ste:1002" version="1">
+        <chg_allow operation="pattern match" mask="true">^([1-9][0-9]*)$</chg_allow>
+      </shadow_state>
+      <shadow_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:ste:1006" version="1">
+        <password operation="pattern match" mask="true">^([!\*]+)</password>
+      </shadow_state>
+      <shadow_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:ste:1007" version="1">
+        <password operation="pattern match" mask="true">.+</password>
+      </shadow_state>
+      <password_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:ste:1011" version="1">
+        <login_shell operation="pattern match" mask="true">^(\/usr/bin/false|/bin/false|/dev/null|/sbin/nologin|sdshell)$</login_shell>
+      </password_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1015" version="1">
+        <value datatype="int" operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1017"/>
+      </variable_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1020" version="1">
+        <value datatype="int" operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1017"/>
+      </variable_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1024" version="1">
+        <value datatype="int" operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1026"/>
+      </variable_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1030" version="1">
+        <value operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1031"/>
+      </variable_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1033" version="1">
+        <value datatype="int" operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1035"/>
+      </variable_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1037" version="1">
+        <value datatype="int" operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1039"/>
+      </variable_state>
+      <textfilecontent54_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1041" version="1">
+        <subexpression operation="pattern match" mask="true">maxrepeat=-?1</subexpression>
+      </textfilecontent54_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1043" version="1">
+        <value datatype="int" operation="less than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1045"/>
+      </variable_state>
+      <shadow_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" id="oval:com.tresys.oval.rhel:ste:1048" version="1">
+        <chg_req datatype="int" operation="less than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1045"/>
+      </shadow_state>
+      <variable_state xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" id="oval:com.tresys.oval.rhel:ste:1050" version="1">
+        <value datatype="int" operation="greater than or equal" mask="true" var_ref="oval:com.tresys.oval.rhel:var:1052"/>
+      </variable_state>
+    </states>
+    <variables>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1012" version="1" datatype="string" comment="Contains all the users within the /etc/shadow file with no password, by username">
+        <object_component object_ref="oval:com.tresys.oval.rhel:obj:1013" item_field="username"/>
+      </local_variable>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1016" version="1" datatype="int" comment="Contains the pam password minlen">
+        <regex_capture pattern="minlen=-?([[:digit:]]+)">
+          <object_component object_ref="oval:com.tresys.oval.rhel:obj:1018" item_field="subexpression"/>
+        </regex_capture>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1017" version="1" datatype="int" comment="Obtains the minimum length specified externally"/>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1021" version="1" datatype="int" comment="Contains the regex used to find the minimum password length of the system">
+        <object_component object_ref="oval:com.tresys.oval.rhel:obj:1022" item_field="subexpression"/>
+      </local_variable>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1025" version="1" datatype="int" comment="Contains the summation of the number of upper and lowercase characters required.">
+        <arithmetic arithmetic_operation="add">
+          <variable_component var_ref="oval:com.tresys.oval.rhel:var:1027"/>
+          <variable_component var_ref="oval:com.tresys.oval.rhel:var:1028"/>
+        </arithmetic>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1026" version="1" datatype="int" comment="Obtains the minimum number of alphabetic characters, both upper and lowercase"/>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1027" version="1" datatype="int" comment="Contains the regex for minimum lowercase alphabetic characters, using the external variable">
+        <regex_capture pattern="lcredit=-?([[:digit:]]+)">
+          <object_component object_ref="oval:com.tresys.oval.rhel:obj:1018" item_field="subexpression"/>
+        </regex_capture>
+      </local_variable>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1028" version="1" datatype="int" comment="Contains the number specified as minimum uppercase for system passwords, in PAM">
+        <regex_capture pattern="ucredit=-?([[:digit:]]+)">
+          <object_component object_ref="oval:com.tresys.oval.rhel:obj:1018" item_field="subexpression"/>
+        </regex_capture>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1031" version="1" datatype="int" comment="Obtains the minimum number of uppercase characters"/>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1034" version="1" datatype="int" comment="Contains the minimum numbers allowed in passwords specified by PAM">
+        <regex_capture pattern="dcredit=-?([[:digit:]]+)">
+          <object_component object_ref="oval:com.tresys.oval.rhel:obj:1018" item_field="subexpression"/>
+        </regex_capture>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1035" version="1" datatype="int" comment="Obtains the minimum number of numbers allows in a password"/>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1038" version="1" datatype="int" comment="Contains the minimum special characters specified within PAM">
+        <regex_capture pattern="ocredit=-?([[:digit:]]+)">
+          <object_component object_ref="oval:com.tresys.oval.rhel:obj:1018" item_field="subexpression"/>
+        </regex_capture>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1039" version="1" datatype="int" comment="Obtains the number allowed of special characters within passwords on the system"/>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1044" version="1" datatype="int" comment="Obtains the system's setting of number of days a password is valid">
+        <object_component object_ref="oval:com.tresys.oval.rhel:obj:1046" item_field="subexpression"/>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1045" version="1" datatype="int" comment="Obtains the maximum number of days a password is valid"/>
+      <local_variable id="oval:com.tresys.oval.rhel:var:1051" version="1" datatype="int" comment="Contains the minimum number of changes before a password can be reused, on the system">
+        <regex_capture pattern="remember=-?([[:digit:]]+)">
+          <object_component object_ref="oval:com.tresys.oval.rhel:obj:1019" item_field="subexpression"/>
+        </regex_capture>
+      </local_variable>
+      <external_variable id="oval:com.tresys.oval.rhel:var:1052" version="1" datatype="int" comment="Contains the minimum number of changes before a password can be reused, supplied externally"/>
+    </variables>
+  </oval_definitions>
+  <results>
+    <system>
+      <definitions>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1000" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1001" version="1" result="false"/>
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1002" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1008" result="true" version="1">
+          <criteria operator="OR" result="true">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1008" version="1" result="true"/>
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1009" version="1" result="error"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1014" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1015" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1019" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1020" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1023" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1024" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1029" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1030" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1032" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1033" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1036" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1037" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1040" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1041" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1042" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1043" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1047" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1048" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:com.tresys.oval.rhel:def:1049" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:com.tresys.oval.rhel:tst:1050" version="1" result="false"/>
+          </criteria>
+        </definition>
+      </definitions>
+      <tests>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1001" version="1" check_existence="all_exist" check="all" result="false"/>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1002" version="1" check="all" result="false">
+          <tested_item item_id="1" result="false"/>
+          <tested_item item_id="2" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1008" version="1" check_existence="none_exist" check="all" result="true"/>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1009" version="1" check_existence="none_exist" check="all" result="error">
+          <tested_item item_id="3" result="not evaluated"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1015" version="1" check="all" result="false">
+          <tested_item item_id="7" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1020" version="1" check="all" result="false">
+          <tested_item item_id="5" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1024" version="1" check="all" result="false">
+          <tested_item item_id="8" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1030" version="1" check="all" result="false">
+          <tested_item item_id="9" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1033" version="1" check="all" result="false">
+          <tested_item item_id="10" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1037" version="1" check="all" result="false">
+          <tested_item item_id="11" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1041" version="1" check_existence="all_exist" check="all" result="false">
+          <tested_item item_id="6" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1043" version="1" check="all" result="false">
+          <tested_item item_id="13" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1048" version="1" check="all" result="false">
+          <tested_item item_id="1" result="false"/>
+          <tested_item item_id="2" result="false"/>
+        </test>
+        <test test_id="oval:com.tresys.oval.rhel:tst:1050" version="1" check="all" result="false"/>
+      </tests>
+      <oval_system_characteristics xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5" xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5 http://oval.mitre.org/language/version5.5/ovalsc/complete/oval-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent http://oval.mitre.org/language/version5.5/ovalsc/complete/independent-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#unix http://oval.mitre.org/language/version5.5/ovalsc/complete/unix-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#linux http://oval.mitre.org/language/version5.5/ovalsc/complete/linux-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 http://oval.mitre.org/language/version5.5/ovalsc/complete/oval-common-schema.xsd">
+        <system_info>
+          <os_name>Linux</os_name>
+          <os_version>#1 SMP Mon Jul 26 22:43:18 UTC 2010</os_version>
+          <architecture>i686</architecture>
+          <primary_host_name>secstate-vm.columbia.tresys.com</primary_host_name>
+          <interfaces>
+            <interface>
+              <interface_name>lo</interface_name>
+              <ip_address>127.0.0.1</ip_address>
+              <mac_address>00:00:00:00:00:00</mac_address>
+            </interface>
+            <interface>
+              <interface_name>eth0</interface_name>
+              <ip_address>10.1.13.231</ip_address>
+              <mac_address>00:0C:29:97:E6:BB</mac_address>
+            </interface>
+            <interface>
+              <interface_name>lo</interface_name>
+              <ip_address>::1</ip_address>
+              <mac_address>00:00:00:00:00:00</mac_address>
+            </interface>
+            <interface>
+              <interface_name>eth0</interface_name>
+              <ip_address>fe80::20c:29ff:fe97:e6bb%eth0</ip_address>
+              <mac_address>00:0C:29:97:E6:BB</mac_address>
+            </interface>
+          </interfaces>
+        </system_info>
+        <collected_objects>
+          <object id="oval:com.tresys.oval.rhel:obj:1003" version="1" flag="does not exist"/>
+          <object id="oval:com.tresys.oval.rhel:obj:1004" version="1" flag="complete">
+            <reference item_ref="1"/>
+            <reference item_ref="2"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1009" version="1" flag="error">
+            <reference item_ref="3"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1010i1009" version="1" flag="error"/>
+          <object id="oval:com.tresys.oval.rhel:obj:1013" version="1" flag="complete"/>
+          <object id="oval:com.tresys.oval.rhel:obj:1015" version="1" flag="complete">
+            <reference item_ref="7"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1018" version="1" flag="complete">
+            <reference item_ref="6"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1019" version="1" flag="does not exist"/>
+          <object id="oval:com.tresys.oval.rhel:obj:1020" version="1" flag="complete">
+            <reference item_ref="5"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1022" version="1" flag="complete">
+            <reference item_ref="4"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1024" version="1" flag="complete">
+            <reference item_ref="8"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1030" version="1" flag="complete">
+            <reference item_ref="9"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1033" version="1" flag="complete">
+            <reference item_ref="10"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1037" version="1" flag="complete">
+            <reference item_ref="11"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1043" version="1" flag="complete">
+            <reference item_ref="13"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1046" version="1" flag="complete">
+            <reference item_ref="12"/>
+          </object>
+          <object id="oval:com.tresys.oval.rhel:obj:1050" version="1" flag="does not exist"/>
+        </collected_objects>
+        <system_data>
+          <shadow_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#unix" id="1" status="exists">
+            <username>root</username>
+            <password>$6$iHud/LGRZFqmvlL5$o3FL6kSPquzdpxhpej8lq0EGKSAQC4/o/EVDLbylCu90nd4BDJrpfPE9vZ7d7.qvRqlAg2MEzYsniplaEVf12.</password>
+            <chg_lst>14865</chg_lst>
+            <chg_allow>0</chg_allow>
+            <chg_req>99999</chg_req>
+            <exp_warn>7</exp_warn>
+            <exp_inact>-1</exp_inact>
+            <exp_date>-1</exp_date>
+            <flag>4294967295</flag>
+          </shadow_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="10" status="exists">
+            <value></value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1034</var_ref>
+          </variable_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="11" status="exists">
+            <value></value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1038</var_ref>
+          </variable_item>
+          <textfilecontent_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="12" status="exists">
+            <path>/etc</path>
+            <filename>login.defs</filename>
+            <pattern>^[[:space:]]*PASS_MAX_DAYS[[:space:]]+([[:digit:]]+)</pattern>
+            <instance datatype="int">1</instance>
+            <text>PASS_MAX_DAYS	99999</text>
+            <subexpression>99999</subexpression>
+          </textfilecontent_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="13" status="exists">
+            <value>99999</value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1044</var_ref>
+          </variable_item>
+          <shadow_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#unix" id="2" status="exists">
+            <username>tresys</username>
+            <password>$1$JvPVI9Cp$JTLuM.5xPrj4U7oKY5hSm.</password>
+            <chg_lst>14865</chg_lst>
+            <chg_allow>0</chg_allow>
+            <chg_req>99999</chg_req>
+            <exp_warn>7</exp_warn>
+            <exp_inact>-1</exp_inact>
+            <exp_date>-1</exp_date>
+            <flag>4294967295</flag>
+          </shadow_item>
+          <textfilecontent_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="4" status="exists">
+            <path>/etc</path>
+            <filename>login.defs</filename>
+            <pattern>^[[:space:]]*PASS_MIN_LEN[[:space:]]+([[:digit:]]+)</pattern>
+            <instance datatype="int">1</instance>
+            <text>PASS_MIN_LEN	5</text>
+            <subexpression>5</subexpression>
+          </textfilecontent_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="5" status="exists">
+            <value>5</value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1021</var_ref>
+          </variable_item>
+          <textfilecontent_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="6" status="exists">
+            <path>/etc/pam.d</path>
+            <filename>system-auth</filename>
+            <pattern>^[[:space:]]*(password[[:space:]]+required[[:space:]]+pam_cracklib\.so.*|password[[:space:]]+requisite[[:space:]]+pam_cracklib\.so.*)</pattern>
+            <instance datatype="int">1</instance>
+            <text>password    requisite     pam_cracklib.so try_first_pass retry=3 type=</text>
+            <subexpression>password    requisite     pam_cracklib.so try_first_pass retry=3 type=</subexpression>
+          </textfilecontent_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="7" status="exists">
+            <value></value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1016</var_ref>
+          </variable_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="8" status="exists">
+            <value>0</value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1025</var_ref>
+          </variable_item>
+          <variable_item xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" id="9" status="exists">
+            <value></value>
+            <var_ref>oval:com.tresys.oval.rhel:var:1028</var_ref>
+          </variable_item>
+        </system_data>
+      </oval_system_characteristics>
+    </system>
+  </results>
+</oval_results>

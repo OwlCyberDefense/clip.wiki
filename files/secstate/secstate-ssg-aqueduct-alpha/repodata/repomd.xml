@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repomd xmlns="http://linux.duke.edu/metadata/repo">
+  <data type="other_db">
+    <location href="repodata/other.sqlite.bz2"/>
+    <checksum type="sha">7fb86dfc6dd43138d871de568fcb27dbbcf349b7</checksum>
+    <timestamp>1343922707</timestamp>
+    <open-checksum type="sha">e02384773715b98a23d93b8c430907082ce553a2</open-checksum>
+    <database_version>10</database_version>
+  </data>
+  <data type="other">
+    <location href="repodata/other.xml.gz"/>
+    <checksum type="sha">c6473935a06fbe4ee2ec38d17572635299e684b0</checksum>
+    <timestamp>1343922707</timestamp>
+    <open-checksum type="sha">dcea038c1e66ebd67d4554260af31a4fa36b5742</open-checksum>
+  </data>
+  <data type="filelists_db">
+    <location href="repodata/filelists.sqlite.bz2"/>
+    <checksum type="sha">8cb10e40d6950bbbfe9ab6fb40f2f61d3be5033d</checksum>
+    <timestamp>1343922707</timestamp>
+    <open-checksum type="sha">a72f85955834cc853d8c00e49ed598715944c52e</open-checksum>
+    <database_version>10</database_version>
+  </data>
+  <data type="filelists">
+    <location href="repodata/filelists.xml.gz"/>
+    <checksum type="sha">e08c20adbad85cc7f27ccf52af552a1438985ddd</checksum>
+    <timestamp>1343922707</timestamp>
+    <open-checksum type="sha">e6782704044e8118a67aab6c188ac3557661e470</open-checksum>
+  </data>
+  <data type="primary_db">
+    <location href="repodata/primary.sqlite.bz2"/>
+    <checksum type="sha">9a64e6a063292a79342587444410e6d66ca08ffb</checksum>
+    <timestamp>1343922707</timestamp>
+    <open-checksum type="sha">861301c685ed444fa662d1d4414ea3fdb179b01d</open-checksum>
+    <database_version>10</database_version>
+  </data>
+  <data type="primary">
+    <location href="repodata/primary.xml.gz"/>
+    <checksum type="sha">a491740744e71f860474f989a1e166124fc869f3</checksum>
+    <timestamp>1343922707</timestamp>
+    <open-checksum type="sha">ab411fd5edde29ea9108b83a5d9932be745b2a38</open-checksum>
+  </data>
+</repomd>

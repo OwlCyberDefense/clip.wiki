@@ -1,0 +1,4 @@
+[secstate-ssg-aqueduct-alpha]
+name=secstate-ssg-aqueduct-alpha
+baseurl=http://oss.tresys.com/files/clip/secstate-ssg-aqueduct-alpha/
+enabaled=1
