@@ -182,8 +182,8 @@ installation disk, please checkout the branch: RHEL5.4-ISO, and run
 
 <table class="wiki">
 <tr><td><strong>File</strong></td><td><strong>Base Distribution</strong></td><td><strong>Architecture</strong></td><td><strong>SHA-1 Checksum</strong></td><td><strong>Size</strong>
-</td></tr><tr><td><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/i386/CLIP-i386.iso">CLIP-i386.iso</a></td><td>CentOS-5.4</td><td>32-bit</td><td><a class="missing changeset" href="/projects/clip/changeset/37775ff23e8de54fd3992d842c6f77db237f58ba" rel="nofollow" title="No changeset 37775ff23e8de54fd3992d842c6f77db237f58ba in the repository">37775ff23e8de54fd3992d842c6f77db237f58ba</a></td><td>443 MB
-</td></tr><tr><td><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/x86_64/CLIP-x86_64.iso">CLIP-x86_64.iso</a></td><td> CentOS-5.4</td><td>64-bit</td><td><a class="missing changeset" href="/projects/clip/changeset/499961f5f0959b4657be8e7cc603b6b415349205" rel="nofollow" title="No changeset 499961f5f0959b4657be8e7cc603b6b415349205 in the repository">499961f5f0959b4657be8e7cc603b6b415349205</a></td><td>493 MB
+</td></tr><tr><td><a href="http://oss.tresys.com/projects/clip/chrome/site/files/clip-3.1.3/i386/CLIP-i386.iso">CLIP-i386.iso</a></td><td>CentOS-5.4</td><td>32-bit</td><td><a class="missing changeset" href="/projects/clip/changeset/37775ff23e8de54fd3992d842c6f77db237f58ba" rel="nofollow" title="No changeset 37775ff23e8de54fd3992d842c6f77db237f58ba in the repository">37775ff23e8de54fd3992d842c6f77db237f58ba</a></td><td>443 MB
+</td></tr><tr><td><a href="http://oss.tresys.com/projects/clip/chrome/site/files/clip-3.1.3/x86_64/CLIP-x86_64.iso">CLIP-x86_64.iso</a></td><td> CentOS-5.4</td><td>64-bit</td><td><a class="missing changeset" href="/projects/clip/changeset/499961f5f0959b4657be8e7cc603b6b415349205" rel="nofollow" title="No changeset 499961f5f0959b4657be8e7cc603b6b415349205 in the repository">499961f5f0959b4657be8e7cc603b6b415349205</a></td><td>493 MB
 </td></tr></table>
 
 * * * * *
