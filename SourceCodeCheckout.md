@@ -16,5 +16,4 @@ git checkout tags/CLIP_RHEL_6.2
 
 CLIP 3.1.4 for RHEL 5.5 and older
 
-{.wiki}
 Please contact Tresys Technology directly for the source code to older versions of CLIP.
