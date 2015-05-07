@@ -17,7 +17,7 @@ installation of CLIP. This release is a minor update based on the CLIP
 3.1.3 for RHEL 5.4 release. In addition to this, a kickstart script and
 some userland packages are needed. The files found below should be
 downloaded and installed as described in
-[GettingStarted](/GettingStarted#installing-the-clip-313-rhel-54-or-clip-314-rhel-55-base-system).
+[GettingStarted](https://github.com/TresysTechnology/clip/wiki/GettingStarted#installing-the-clip-313-rhel-54-or-clip-314-rhel-55-base-system).
 
 ### Kickstart
 
@@ -81,11 +81,11 @@ downloaded and installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-3.1-4.0.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.4/x86_64/selinux-policy-clip-3.1-4.0.noarch.rpm)\
+> [selinux-policy-clip-3.1-4.0.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.4/x86_64/selinux-policy-clip-3.1-4.0.noarch.rpm)
 >  SHA-1:
 > [c405ba23044fe9cc159d83d1ddb3f7a06f543abe](/projects/clip/changeset/c405ba23044fe9cc159d83d1ddb3f7a06f543abe "No changeset c405ba23044fe9cc159d83d1ddb3f7a06f543abe in the repository")
 
-> [selinux-policy-clip-3.1-4.0.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.4/SRPM/selinux-policy-clip-3.1-4.0.src.rpm)\
+> [selinux-policy-clip-3.1-4.0.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.4/SRPM/selinux-policy-clip-3.1-4.0.src.rpm)
 >  SHA-1:
 > [d74ecac0b2a653c20eab0cfd40f7aa4c54404262](/projects/clip/changeset/d74ecac0b2a653c20eab0cfd40f7aa4c54404262 "No changeset d74ecac0b2a653c20eab0cfd40f7aa4c54404262 in the repository")
 
@@ -106,7 +106,7 @@ installed as described in
 
 > [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/clip.ks)
 >  SHA-1:
-> [e8eeee778318bfe8efe6f5fd4951292ad670cd76](/projects/clip/changeset/e8eeee778318bfe8efe6f5fd4951292ad670cd76 "No changeset e8eeee778318bfe8efe6f5fd4951292ad670cd76 in the repository")\
+> [e8eeee778318bfe8efe6f5fd4951292ad670cd76](/projects/clip/changeset/e8eeee778318bfe8efe6f5fd4951292ad670cd76 "No changeset e8eeee778318bfe8efe6f5fd4951292ad670cd76 in the repository")
 
 ### Userland Binary Packages
 
@@ -163,11 +163,11 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-3.1-3.0.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/x86_64/selinux-policy-clip-3.1-3.0.noarch.rpm)\
+> [selinux-policy-clip-3.1-3.0.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/x86_64/selinux-policy-clip-3.1-3.0.noarch.rpm)
 >  SHA-1:
 > [6a4ec9b02118afc5de2066e5efc131ec22c556a0](/projects/clip/changeset/6a4ec9b02118afc5de2066e5efc131ec22c556a0 "No changeset 6a4ec9b02118afc5de2066e5efc131ec22c556a0 in the repository")
 
-> [selinux-policy-clip-3.1-3.0.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/SRPM/selinux-policy-clip-3.1-3.0.src.rpm)\
+> [selinux-policy-clip-3.1-3.0.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/SRPM/selinux-policy-clip-3.1-3.0.src.rpm)
 >  SHA-1:
 > [3f76ff9ffeb558cec82afc68b0bfeac0bd7e2894](/projects/clip/changeset/3f76ff9ffeb558cec82afc68b0bfeac0bd7e2894 "No changeset 3f76ff9ffeb558cec82afc68b0bfeac0bd7e2894 in the repository")
 
@@ -201,9 +201,9 @@ installed as described in
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.1.2/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.1.2/clip.ks)
 >  SHA-1:
-> [e688f72d2ce99962e40c7b3f21a1c595b5a588b9](/projects/clip/changeset/e688f72d2ce99962e40c7b3f21a1c595b5a588b9 "No changeset e688f72d2ce99962e40c7b3f21a1c595b5a588b9 in the repository")\
+> [e688f72d2ce99962e40c7b3f21a1c595b5a588b9](/projects/clip/changeset/e688f72d2ce99962e40c7b3f21a1c595b5a588b9 "No changeset e688f72d2ce99962e40c7b3f21a1c595b5a588b9 in the repository")
 
 ### Userland Binary Packages
 
@@ -259,11 +259,11 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-3.1-1.1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.1.2/noarch/selinux-policy-clip-3.1-1.1.noarch.rpm)\
+> [selinux-policy-clip-3.1-1.1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.1.2/noarch/selinux-policy-clip-3.1-1.1.noarch.rpm)
 >  SHA-1:
 > [008ca6111157f610577bead531f10be261a31ba5](/projects/clip/changeset/008ca6111157f610577bead531f10be261a31ba5 "No changeset 008ca6111157f610577bead531f10be261a31ba5 in the repository")
 
-> [selinux-policy-clip-3.1-1.1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.1.2/SRPM/selinux-policy-clip-3.1-1.1.src.rpm)\
+> [selinux-policy-clip-3.1-1.1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.1.2/SRPM/selinux-policy-clip-3.1-1.1.src.rpm)
 >  SHA-1:
 > [33f23dd8f779deea3b27362de30ee15d0c737faf](/projects/clip/changeset/33f23dd8f779deea3b27362de30ee15d0c737faf "No changeset 33f23dd8f779deea3b27362de30ee15d0c737faf in the repository")
 
@@ -282,9 +282,9 @@ installed as described in
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.3.1/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.3.1/clip.ks)
 >  SHA-1:
-> [b59d85206c82639464acd4d566c9146296f12da2](/projects/clip/changeset/b59d85206c82639464acd4d566c9146296f12da2 "No changeset b59d85206c82639464acd4d566c9146296f12da2 in the repository")\
+> [b59d85206c82639464acd4d566c9146296f12da2](/projects/clip/changeset/b59d85206c82639464acd4d566c9146296f12da2 "No changeset b59d85206c82639464acd4d566c9146296f12da2 in the repository")
 
 ### Userland Binary Packages
 
@@ -336,11 +336,11 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-3.1-1.1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.3.1/selinux-policy-clip-3.1-1.1.noarch.rpm)\
+> [selinux-policy-clip-3.1-1.1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.3.1/selinux-policy-clip-3.1-1.1.noarch.rpm)
 >  SHA-1:
 > [5fd717f6246760570624c1ffa617e63bdda10fca](/projects/clip/changeset/5fd717f6246760570624c1ffa617e63bdda10fca "No changeset 5fd717f6246760570624c1ffa617e63bdda10fca in the repository")
 
-> [selinux-policy-clip-3.1-1.1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.3.1/selinux-policy-clip-3.1-1.1.src.rpm)\
+> [selinux-policy-clip-3.1-1.1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip3.3.1/selinux-policy-clip-3.1-1.1.src.rpm)
 >  SHA-1:
 > [f430f0502af0accf7d7be901453b43be8c172880](/projects/clip/changeset/f430f0502af0accf7d7be901453b43be8c172880 "No changeset f430f0502af0accf7d7be901453b43be8c172880 in the repository")
 
@@ -359,9 +359,9 @@ installed as described in
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.3/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.3/clip.ks)
 >  SHA-1:
-> [97c3e2b34cd58bf0c3fc5eee5e2e1ebf78b9bfe9](/projects/clip/changeset/97c3e2b34cd58bf0c3fc5eee5e2e1ebf78b9bfe9 "No changeset 97c3e2b34cd58bf0c3fc5eee5e2e1ebf78b9bfe9 in the repository")\
+> [97c3e2b34cd58bf0c3fc5eee5e2e1ebf78b9bfe9](/projects/clip/changeset/97c3e2b34cd58bf0c3fc5eee5e2e1ebf78b9bfe9 "No changeset 97c3e2b34cd58bf0c3fc5eee5e2e1ebf78b9bfe9 in the repository")
 
 ### Userland Binary Packages
 
@@ -399,11 +399,11 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-3.1-0.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.3/selinux-policy-clip-3.1-0.noarch.rpm)\
+> [selinux-policy-clip-3.1-0.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.3/selinux-policy-clip-3.1-0.noarch.rpm)
 >  SHA-1:
 > [0a556dd8dc9bd236ee89865fa82c06ad6d050d46](/projects/clip/changeset/0a556dd8dc9bd236ee89865fa82c06ad6d050d46 "No changeset 0a556dd8dc9bd236ee89865fa82c06ad6d050d46 in the repository")
 
-> [selinux-policy-clip-3.1-0.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.3/selinux-policy-clip-3.1-0.src.rpm)\
+> [selinux-policy-clip-3.1-0.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.3/selinux-policy-clip-3.1-0.src.rpm)
 >  SHA-1:
 > [edcb88aa3278f7e472bd2bfad8ae48ab79332ccc](/projects/clip/changeset/edcb88aa3278f7e472bd2bfad8ae48ab79332ccc "No changeset edcb88aa3278f7e472bd2bfad8ae48ab79332ccc in the repository")
 
@@ -422,9 +422,9 @@ installed as described in
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.2/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.2/clip.ks)
 >  SHA-1:
-> [aa734846c72e7796ef37198e5a4515940f95ab80](/projects/clip/changeset/aa734846c72e7796ef37198e5a4515940f95ab80 "No changeset aa734846c72e7796ef37198e5a4515940f95ab80 in the repository")\
+> [aa734846c72e7796ef37198e5a4515940f95ab80](/projects/clip/changeset/aa734846c72e7796ef37198e5a4515940f95ab80 "No changeset aa734846c72e7796ef37198e5a4515940f95ab80 in the repository")
 
 ### Userland Binary Packages
 
@@ -476,11 +476,11 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-3.0-1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.2/selinux-policy-clip-3.0-1.noarch.rpm)\
+> [selinux-policy-clip-3.0-1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.2/selinux-policy-clip-3.0-1.noarch.rpm)
 >  SHA-1:
 > [23571b866338aef5a8406fcda4659717e732c5ec](/projects/clip/changeset/23571b866338aef5a8406fcda4659717e732c5ec "No changeset 23571b866338aef5a8406fcda4659717e732c5ec in the repository")
 
-> [selinux-policy-clip-3.0-1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.2/selinux-policy-clip-3.0-1.src.rpm)\
+> [selinux-policy-clip-3.0-1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.2/selinux-policy-clip-3.0-1.src.rpm)
 >  SHA-1:
 > [8f24a53ee772396d802465b8fdc600e2fde86945](/projects/clip/changeset/8f24a53ee772396d802465b8fdc600e2fde86945 "No changeset 8f24a53ee772396d802465b8fdc600e2fde86945 in the repository")
 
@@ -499,9 +499,9 @@ installed as described in
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.1/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.1/clip.ks)
 >  SHA-1:
-> [d753db1944ce365052b0e2c7cdded927b9060b5b](/projects/clip/changeset/d753db1944ce365052b0e2c7cdded927b9060b5b "No changeset d753db1944ce365052b0e2c7cdded927b9060b5b in the repository")\
+> [d753db1944ce365052b0e2c7cdded927b9060b5b](/projects/clip/changeset/d753db1944ce365052b0e2c7cdded927b9060b5b "No changeset d753db1944ce365052b0e2c7cdded927b9060b5b in the repository")
 
 ### Userland Binary Packages
 
@@ -523,11 +523,11 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-2.0-3.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.1/selinux-policy-clip-2.0-3.noarch.rpm)\
+> [selinux-policy-clip-2.0-3.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.1/selinux-policy-clip-2.0-3.noarch.rpm)
 >  SHA-1:
 > [eb3a836e18ac827754fd46a3857db845b1366592](/projects/clip/changeset/eb3a836e18ac827754fd46a3857db845b1366592 "No changeset eb3a836e18ac827754fd46a3857db845b1366592 in the repository")
 
-> [selinux-policy-clip-2.0-3.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.1/selinux-policy-clip-2.0-3.src.rpm)\
+> [selinux-policy-clip-2.0-3.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5.1/selinux-policy-clip-2.0-3.src.rpm)
 >  SHA-1:
 > [327f5437183878d1e79f077bfbc3ef25c4818e69](/projects/clip/changeset/327f5437183878d1e79f077bfbc3ef25c4818e69 "No changeset 327f5437183878d1e79f077bfbc3ef25c4818e69 in the repository")
 
@@ -546,9 +546,9 @@ installed as described in
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5/clip.ks)
 >  SHA-1:
-> [8979426eb4f9a062a4dd11620a2ed7e3ab890073](/projects/clip/changeset/8979426eb4f9a062a4dd11620a2ed7e3ab890073 "No changeset 8979426eb4f9a062a4dd11620a2ed7e3ab890073 in the repository")\
+> [8979426eb4f9a062a4dd11620a2ed7e3ab890073](/projects/clip/changeset/8979426eb4f9a062a4dd11620a2ed7e3ab890073 "No changeset 8979426eb4f9a062a4dd11620a2ed7e3ab890073 in the repository")
 
 ### Userland Binary Packages
 
@@ -567,10 +567,10 @@ installed as described in
 
 ### SELinux Policy
 
-> [selinux-policy-clip-2.0-1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5/selinux-policy-clip-2.0-1.noarch.rpm)\
+> [selinux-policy-clip-2.0-1.noarch.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5/selinux-policy-clip-2.0-1.noarch.rpm)
 >  SHA-1:
 > [e976677a9c6219fba3ccda060fa8815fdc59920e](/projects/clip/changeset/e976677a9c6219fba3ccda060fa8815fdc59920e "No changeset e976677a9c6219fba3ccda060fa8815fdc59920e in the repository")
 
-> [selinux-policy-clip-2.0-1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5/selinux-policy-clip-2.0-1.src.rpm)\
+> [selinux-policy-clip-2.0-1.src.rpm](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/rhel5/selinux-policy-clip-2.0-1.src.rpm)
 >  SHA-1:
 > [d0ffc2b506900f8d2d36e5ad91af68245429a423](/projects/clip/changeset/d0ffc2b506900f8d2d36e5ad91af68245429a423 "No changeset d0ffc2b506900f8d2d36e5ad91af68245429a423 in the repository")
