@@ -100,11 +100,11 @@ Hat Enterprise Linux 5.4 Server, so these discs are necessary to begin
 installation of CLIP. In addition to this, a kickstart script and some
 userland packages are needed. The files found below should be downloaded
 installed as described in
-[GettingStarted](/projects/clip/wiki/GettingStarted#RHEL5.4).
+[GettingStarted](https://github.com/TresysTechnology/clip/wiki/GettingStarted#installing-the-clip-313-rhel-54-or-clip-314-rhel-55-base-system).
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.3/clip.ks)
 >  SHA-1:
 > [e8eeee778318bfe8efe6f5fd4951292ad670cd76](/projects/clip/changeset/e8eeee778318bfe8efe6f5fd4951292ad670cd76 "No changeset e8eeee778318bfe8efe6f5fd4951292ad670cd76 in the repository")\
 
