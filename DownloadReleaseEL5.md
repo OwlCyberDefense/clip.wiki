@@ -17,11 +17,11 @@ installation of CLIP. This release is a minor update based on the CLIP
 3.1.3 for RHEL 5.4 release. In addition to this, a kickstart script and
 some userland packages are needed. The files found below should be
 downloaded and installed as described in
-[GettingStarted](/projects/clip/wiki/GettingStarted#RHEL5.4).
+[GettingStarted](https://github.com/TresysTechnology/clip/wiki/GettingStarted#installing-the-clip-313-rhel-54-or-clip-314-rhel-55-base-system).
 
 ### Kickstart
 
-> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.4/clip.ks)\
+> [clip.ks](https://raw.githubusercontent.com/wiki/TresysTechnology/clip/files/clip-3.1.4/clip.ks)
 >  SHA-1:
 > [88d4633eefac210f1e7d1d7649bc9bd061aec8c0](/projects/clip/changeset/88d4633eefac210f1e7d1d7649bc9bd061aec8c0 "No changeset 88d4633eefac210f1e7d1d7649bc9bd061aec8c0 in the repository")\
 
