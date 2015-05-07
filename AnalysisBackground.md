@@ -21,4 +21,4 @@ Security Systems" High Impact requirements
 
 Defense Information System Agency (DISA) Information Assurance Support
 Environment (IASE) Secuirty Technical Implementation Guides (STIG) [Unix
-V5R1](http://iase.disa.mil/stigs/stig/unix-stig-v5r1.pdf)
+V5R1](http://iasecontent.disa.mil/stigs/zip/Apr2015/U_RedHat_6_V1R7_STIG.zip)
