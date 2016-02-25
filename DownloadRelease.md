@@ -1,4 +1,6 @@
 #Download a CLIP Release
+##RHEL 7
+-   [Download CLIP for RHEL 7.0](DownloadReleaseEL7)
 
 ##RHEL 6
 -   [Download CLIP for RHEL 6.3](DownloadReleaseEL6#clip-for-rhel-63)
