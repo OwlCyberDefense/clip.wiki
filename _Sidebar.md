@@ -3,6 +3,7 @@
  * [[GettingStarted]]
  * [[AnalysisBackground]]
 * [[DownloadRelease]]
+ * [[DownloadReleaseEL7]]
  * [[DownloadReleaseEL6]]
  * [[DownloadReleaseEL5]]
  * [[DownloadReleaseEL4]]
