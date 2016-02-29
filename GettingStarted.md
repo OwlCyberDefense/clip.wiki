@@ -35,7 +35,7 @@ can use yum to install packages from Redhats EPEL and the Tresys OSS yum
 repositories.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](DownloadRelease#clip-313-for-rhel-54).
+[DownloadRelease](DownloadReleaseEL5#clip-313-for-rhel-54).
 This file supplies Red Hat's installer, anaconda, with various
 install-time parameters. The local copy of the generic kickstart file
 needs to have the following edits made to it:
@@ -185,7 +185,7 @@ can use yum to install packages from Redhats EPEL and the Tresys OSS yum
 repositories.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](DownloadRelease#clip-312-rhel-53).
+[DownloadRelease](DownloadReleaseEL5#clip-312-rhel-53).
 This file supplies Red Hat's installer, anaconda, with various
 install-time parameters. The local copy of the generic kickstart file
 needs to have the following edits made to it:
