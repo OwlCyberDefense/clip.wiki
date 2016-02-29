@@ -185,7 +185,7 @@ can use yum to install packages from Redhats EPEL and the Tresys OSS yum
 repositories.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadRelease#CLIP3.1.2RHEL5.3).
+[DownloadRelease](DownloadRelease#CLIP3.1.2RHEL5.3).
 This file supplies Red Hat's installer, anaconda, with various
 install-time parameters. The local copy of the generic kickstart file
 needs to have the following edits made to it:
@@ -299,7 +299,7 @@ can use yum to install packages from Redhats EPEL and the Tresys OSS yum
 repositories.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#clip-311-rhel-53).
+[DownloadRelease](DownloadReleaseEL5#clip-311-rhel-53).
 This file supplies Red Hat's installer, anaconda, with various
 install-time parameters. The local copy of the generic kickstart file
 needs to have the following edits made to it:
@@ -366,7 +366,7 @@ password you created.
 
 Install the CLIP RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#clip-311-rhel-53):
+[DownloadRelease](DownloadReleaseEL5#clip-311-rhel-53):
 
 ``` {.wiki}
 rpm -ivh --force clip-3.1-1.$ARCH.rpm
@@ -423,7 +423,7 @@ To begin installation of the Certified Linux Integration Platform, first
 obtain installation discs for Red Hat Enterprise Linux 5.3, Server.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-53). This
+[DownloadRelease](DownloadReleaseEL5#rhel-53). This
 file supplies Red Hat's installer, anaconda, with various install-time
 parameters. The local copy of the generic kickstart file needs to have
 the following edits made to it:
@@ -499,7 +499,7 @@ permissive.
 
 First, install the PAM RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-53). This rpm
+[DownloadRelease](DownloadReleaseEL5#rhel-53). This rpm
 includes a patched cracklib module that allows password restrictions to
 be applied to the root user.
 
@@ -509,7 +509,7 @@ rpm -Uvh --force pam-0.99.6.2-3.27.$ARCH.rpm
 
 Next, install the CLIP RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-53):
+[DownloadRelease](DownloadReleaseEL5#rhel-53):
 
 ``` {.wiki}
 rpm -ivh --force clip-3.1-0.$ARCH.rpm
@@ -520,7 +520,7 @@ will overwrite files already installed by another package.
 
 Now download the updated SELinux toolchain and policy RPMs found in the
 SELinux Policy section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-53). To
+[DownloadRelease](DownloadReleaseEL5#rhel-53). To
 install the new policy, it is necessary to temporarily force SELinux
 into permissive mode:
 
@@ -567,7 +567,7 @@ supports per packet labeling using SECMARK. A detailed description of
 SECMARK is available at:
 <http://james-morris.livejournal.com/11010.html>. The IPTables package
 is available at
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-53)
+[DownloadRelease](DownloadReleaseEL5#rhel-53)
 
 To use the update first install the rpm:
 
@@ -630,7 +630,7 @@ To begin installation of the Certified Linux Integration Platform, first
 obtain installation discs for Red Hat Enterprise Linux 5.2, Server.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-52). This
+[DownloadRelease](DownloadReleaseEL5#rhel-52). This
 file supplies Red Hat's installer, anaconda, with various install-time
 parameters. The local copy of the generic kickstart file needs to have
 the following edits made to it:
@@ -706,7 +706,7 @@ permissive.
 
 First, install the PAM RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-52). This rpm
+[DownloadRelease](DownloadReleaseEL5#rhel-52). This rpm
 includes a patched cracklib module that allows password restrictions to
 be applied to the root user.
 
@@ -716,7 +716,7 @@ rpm -Uvh --force pam-0.99.6.2-3.27.$ARCH.rpm
 
 Next, install the CLIP RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-52):
+[DownloadRelease](DownloadReleaseEL5#rhel-52):
 
 ``` {.wiki}
 rpm -ivh --force clip-2.0-1.$ARCH.rpm
@@ -730,7 +730,7 @@ supports per packet labeling using SECMARK. A detailed description of
 SECMARK is available at:
 <http://james-morris.livejournal.com/11010.html>. The IPTables package
 is available at
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-52)
+[DownloadRelease](DownloadReleaseEL5#rhel-52)
 
 To use the update first install the rpm:
 
@@ -766,7 +766,7 @@ returns errors and was not easily solvable as part of our back port.
 
 Now download the updated SELinux toolchain and policy RPMs found in the
 SELinux Policy section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-52). To
+[DownloadRelease](DownloadReleaseEL5#rhel-52). To
 install the new policy, it is necessary to temporarily force SELinux
 into permissive mode:
 
@@ -827,7 +827,7 @@ To begin installation of the Certified Linux Integration Platform, first
 obtain installation discs for Red Hat Enterprise Linux 5.1, Server.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-51). This
+[DownloadRelease](DownloadReleaseEL5#rhel-51). This
 file supplies Red Hat's installer, anaconda, with various install-time
 parameters. The local copy of the generic kickstart file needs to have
 the following edits made to it:
@@ -902,7 +902,7 @@ permissive.
 
 First, install the CLIP RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-51):
+[DownloadRelease](DownloadReleaseEL5#rhel-51):
 
 ``` {.wiki}
 rpm -ivh --force clip-2.0-1.arch.rpm
@@ -919,7 +919,7 @@ supports per packet labeling using SECMARK. A detailed description of
 SECMARK is available at:
 <http://james-morris.livejournal.com/11010.html>. The IPTables package
 is available from the download page
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-51).
+[DownloadRelease](DownloadReleaseEL5#rhel-51).
 
 To use the update first install the rpm:
 
@@ -954,7 +954,7 @@ not descriptive. This problem exists because of the way that IPTables
 returns errors and was not easily solvable as part of our back port.
 
 Now download the policy RPM found in the SELinux Policy section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-51). To
+[DownloadRelease](DownloadReleaseEL5#rhel-51). To
 install the new policy, it is necessary to temporarily force SELinux
 into permissive mode:
 
@@ -1010,7 +1010,7 @@ To begin installation of the Certified Linux Integration Platform, first
 obtain installation discs for Red Hat Enterprise Linux 5, Server.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-5). This file
+[DownloadRelease](DownloadReleaseEL5#rhel-5). This file
 supplies Red Hat's installer, anaconda, with various install-time
 parameters. The local copy of the generic kickstart file needs to have
 the following edits made to it:
@@ -1076,7 +1076,7 @@ permissive.
 
 First, install the CLIP RPM for your architecture found in the Userland
 Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-5):
+[DownloadRelease](DownloadReleaseEL5#rhel-5):
 
 ``` {.wiki}
 rpm -ivh --force clip-2.0-1.arch.rpm
@@ -1097,7 +1097,7 @@ pam-0.99.6.2-3.22.el5. This will not be needed when RHEL 5 Update 1 is
 released.
 
 Now download the policy RPM found in the SELinux Policy section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#rhel-5). To install
+[DownloadRelease](DownloadReleaseEL5#rhel-5). To install
 the new policy, it is necessary to temporarily force SELinux into
 permissive mode:
 
@@ -1146,7 +1146,7 @@ obtain installation discs for Red Hat Enterprise Linux 4, Update 5
 Enterprise Server.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL4#rhel-4). This file
+[DownloadRelease](DownloadReleaseEL4#rhel-4). This file
 supplies Red Hat's installer, anaconda, with various install-time
 parameters. The local copy of the generic kickstart file needs to have
 the following edits made to it:
@@ -1214,7 +1214,7 @@ in Quick Install.
 
 To install the packages simultaneously, download the tarball found in
 the All Files section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL4#rhel-4). Then,
+[DownloadRelease](DownloadReleaseEL4#rhel-4). Then,
 follow the instructions below:
 
 ``` {.wiki}
@@ -1237,7 +1237,7 @@ the second of which requires setting SELinux's enforcing mode to
 permissive.
 
 First, install the RPMs found in the Userland Packages section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL4#rhel-4), in this
+[DownloadRelease](DownloadReleaseEL4#rhel-4), in this
 order:
 
 ``` {.wiki}
@@ -1261,7 +1261,7 @@ files provided by CLIP. A log of these changes is written to
 /var/log/clip\_install.log.
 
 Now download the policy RPM found in the SELinux Policy section of
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL4#rhel-4). To install
+[DownloadRelease](DownloadReleaseEL4#rhel-4). To install
 the new policy, it is necessary to temporarily force SELinux into
 permissive mode:
 
