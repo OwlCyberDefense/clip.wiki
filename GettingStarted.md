@@ -35,7 +35,7 @@ can use yum to install packages from Redhats EPEL and the Tresys OSS yum
 repositories.
 
 Next, obtain the kickstart file (clip.ks) from
-[DownloadRelease](/projects/clip/wiki/DownloadRelease#clip-314-for-rhel-54).
+[DownloadRelease](/TresysTechnology/clip/wiki/DownloadRelease#clip-314-for-rhel-54).
 This file supplies Red Hat's installer, anaconda, with various
 install-time parameters. The local copy of the generic kickstart file
 needs to have the following edits made to it:
@@ -140,7 +140,7 @@ supports per packet labeling using SECMARK. A detailed description of
 SECMARK is available at:
 <http://james-morris.livejournal.com/11010.html>. The IPTables package
 is available at
-[DownloadRelease](/projects/clip/wiki/DownloadReleaseEL5#clip-313-for-rhel-54)
+[DownloadRelease](DownloadReleaseEL5#clip-313-for-rhel-54)
 
 If you would like to utilize the packet labeling feature, after
 installing the system turn off the compat\_net option that is enabled by
