@@ -41,10 +41,7 @@ these areas in the following manner.
     modification of data. Data integrity need not be limited to system
     security relevant information, but all information contained on the
     system. The mandatory access controls provided by SELinux ensures
-    the integrity of the data. CLIP also uses AIDE to create an initial database
-    of files on the system after installation. A configurable cron job runs every 24
-    hours and reports file changes to /var/log/aide.log. Configurations to /etc/aide.conf
-    may be made in the kickstart script to meet your requirements.
+    the integrity of the data.
 -   **Availability**: SELinux policy isolates data into separate security
     domains. CLIP provides a utility to backup file security labels,
     allowing overall filesystem backup to occur without affecting the
