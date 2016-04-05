@@ -24,8 +24,8 @@ operating system security requirements are:
     Support Environment (IASE) Security Technical Implementation Guides
     (STIG) Unix V5R1
 
-The requirements identify the following four areas: Confidentiality,
-Integrity, Availability and Accountability. CLIP is designed to support
+The requirements identify the following three areas: Confidentiality,
+Integrity, and Accountability. CLIP is designed to support
 these areas in the following manner.
 
 -   **Confidentiality**: SELinux policy is used in CLIP to guarantee that
@@ -42,10 +42,6 @@ these areas in the following manner.
     security relevant information, but all information contained on the
     system. The mandatory access controls provided by SELinux ensures
     the integrity of the data.
--   **Availability**: SELinux policy isolates data into separate security
-    domains. CLIP provides a utility to backup file security labels,
-    allowing overall filesystem backup to occur without affecting the
-    security relevant state of the filesystem.
 -   **Accountability**: In any type of secure system, it is essential to
     maintain accountability for security relevant events. CLIP uses
     system call auditing, combined with the auditing and user
