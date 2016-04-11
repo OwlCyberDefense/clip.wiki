@@ -13,6 +13,15 @@ using CLIP, implementers can provide evidence of compliance with
 established operating system security requirements. These established
 operating system security requirements are:
 
+-   National Institute of Standards and Technology (NIST) Special
+    Publication 800-53 revision 4
+-   Defense Information System Agency (DISA) Information Assurance
+    Support Environment (IASE) Security Technical Implementation Guides
+    (STIG) RHEL 7
+
+Additionally, the use of CLIP may provide implementers with the ability
+to provide evidence of compliance with the following:
+
 -   Director of Central Intelligence Directive 6/3 “Protecting Sensitive
     Compartmented Information within Information Systems” (DCID 6/3)
     Protection Level 4 (PL4)
@@ -20,9 +29,6 @@ operating system security requirements are:
     Catalog for National Security Systems” High Impact requirements
 -   Department of Defense (DoD) Instruction Number 8500.2 “Information
     Assurance (IA) Implementation” MAC I Classified requirements
--   Defense Information System Agency (DISA) Information Assurance
-    Support Environment (IASE) Security Technical Implementation Guides
-    (STIG) Unix V5R1
 
 The requirements identify the following three areas: Confidentiality,
 Integrity, and Accountability. CLIP is designed to support
