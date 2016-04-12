@@ -9,15 +9,15 @@ mandatory access control (MAC), discretionary access control (DAC), and
 data separation. With this foundation in place, the hosted application
 need only concern itself with the specific security details of its task
 and not necessarily those associated with these overhead functions. By
-using CLIP, implementers can provide evidence of compliance with
-established operating system security requirements. These established
-operating system security requirements are:
+using CLIP, implementers can provide evidence of compliance with the 
+following established operating system security requirements and
+guidelines:
 
 -   National Institute of Standards and Technology (NIST) Special
     Publication 800-53 revision 4
 -   Defense Information System Agency (DISA) Information Assurance
     Support Environment (IASE) Security Technical Implementation Guides
-    (STIG) RHEL 7
+    (STIG) (RHEL 7 Draft for latest release)
 
 Additionally, the use of CLIP may provide implementers with the ability
 to provide evidence of compliance with the following:
@@ -55,7 +55,7 @@ these areas in the following manner.
     with detailed information about all security relevant changes to a
     system's state.
 
-CLIP currently consists of the following two instances:
+CLIP currently consists of the following four instances:
 
 -   The initial release configured a SELinux installation on a RHEL 4
     system to support developers in meeting the Director of Central
@@ -67,10 +67,21 @@ CLIP currently consists of the following two instances:
     Standards and Technology (NIST) Special Publication (SP) 800-53
     “Recommended Security Controls for Federal Information Systems” High
     Impact requirements.
+-   The third release targeted RHEL 6 and supported developers in meeting
+    National Institute of Standards and Technology (NIST) Special
+    Publication (SP) 800-53 revision 4 and Defense Information System Agency
+    (DISA) Information Assurance Support Environment (IASE) Security
+    Technical Implementation Guides (STIG) RHEL 6
+-   The fourth release targeted RHEL 7 and supported developers in meeting
+    National Institute of Standards and Technology (NIST) Special
+    Publication (SP) 800-53 revision 4 and Defense Information System Agency
+    (DISA) Information Assurance Support Environment (IASE) Security
+    Technical Implementation Guides (STIG) RHEL 7 Draft
+
 
 ##Project Goals
 
-The goals for the the CLIP Project are to provide the following items:
+The goals for the CLIP Project are to provide the following items:
 
 1. A mapping between security requirements and operating system functions.
 2. A configuration of an operating system which satisfies the security
