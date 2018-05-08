@@ -1,4 +1,4 @@
-##Project Overview
+## Project Overview
 
 The Certifiable Linux Integration Platform (CLIP) project provides a
 security hardened operating system platform to host secure applications.
@@ -79,7 +79,7 @@ CLIP currently consists of the following four instances:
     Technical Implementation Guides (STIG) RHEL 7 Draft
 
 
-##Project Goals
+## Project Goals
 
 The goals for the CLIP Project are to provide the following items:
 
